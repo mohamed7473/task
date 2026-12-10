@@ -1,2 +1,3 @@
 idli : 10
 dosa : 40
+pongal : 35 
