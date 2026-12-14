@@ -1,0 +1,79 @@
+{
+    "idli": {
+        "opening_stock": 100,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 10
+    },
+    "dosa": {
+        "opening_stock": 0,
+        "added": 100,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 30
+    },
+    "pongal": {
+        "opening_stock": 0,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 35
+    },
+    "poori": {
+        "opening_stock": 0,
+        "added": 50,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 40
+    },
+    "vada": {
+        "opening_stock": 0,
+        "added": 100,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 10
+    },
+    "tea": {
+        "opening_stock": 0,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 12
+    },
+    "coffee": {
+        "opening_stock": 0,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 15
+    },
+    "upma": {
+        "opening_stock": 0,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 25
+    },
+    "chapati": {
+        "opening_stock": 0,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 15
+    },
+    "parotta": {
+        "opening_stock": 0,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 20
+    },
+    "rice": {
+        "opening_stock": 100,
+        "added": 0,
+        "sold": 0,
+        "adjustment": 0,
+        "price": 100
+    }
+}

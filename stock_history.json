@@ -1,0 +1,34 @@
+[
+    {
+        "date": "2026-12-14",
+        "time": "16:52:08",
+        "action": "STOCK ADDED",
+        "dish": "dosa",
+        "quantity": 100,
+        "details": "Multiple stock addition"
+    },
+    {
+        "date": "2026-12-14",
+        "time": "16:52:08",
+        "action": "STOCK ADDED",
+        "dish": "poori",
+        "quantity": 50,
+        "details": "Multiple stock addition"
+    },
+    {
+        "date": "2026-12-14",
+        "time": "16:52:08",
+        "action": "STOCK ADDED",
+        "dish": "vada",
+        "quantity": 100,
+        "details": "Multiple stock addition"
+    },
+    {
+        "date": "2026-12-14",
+        "time": "16:53:16",
+        "action": "NEW DISH INSERTED",
+        "dish": "rice",
+        "quantity": 100,
+        "details": "Price: Rs.100"
+    }
+]
